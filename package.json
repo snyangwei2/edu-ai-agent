@@ -9,9 +9,16 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@langchain/core": "^1.1.15",
+    "@langchain/openai": "^1.2.2",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.0.0",
+    "langchain": "^1.2.10",
+    "lucide-react": "^0.562.0",
     "next": "16.1.1",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "zod": "^4.3.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
